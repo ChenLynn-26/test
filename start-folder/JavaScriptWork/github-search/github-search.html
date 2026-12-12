@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub検索 | ポートフォリオ</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>GitHub検索</h1>
+    <nav>
+      <ul>
+        <li><a href="../../index.html">ホーム</a></li>
+        <li><a href="../../work.html">課題一覧</a></li>
+        <li><a href="../../contact.html">お問い合わせ</a></li>
+        <li><a href="../work_1_3/1_3.html">関数課題（1_3）</a></li>
+        <li><a href="../work_1_4/1_4.html">基本構文課題（1_4）</a></li>
+        <li><a href="../calculator/calculate.html">電卓</a></li>
+        <li><a href="../work_1_6/1_6.html">非同期処理課題（1_6）</a></li>
+        <li><a href="github-search.html">GitHub検索</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>GitHubアカウント検索</h2>
+      <form id="search-form">
+        <label for="username-input">GitHubユーザー名：</label>
+        <input type="text" id="username-input" placeholder="例: ChenLynn-26" required>
+        <button type="submit">検索</button>
+      </form>
+
+      <p id="status-message"></p>
+      <div id="result-area"></div>
+    </section>
+  </main>
+
+  <script src="github-search.js"></script>
+</body>
+</html>
