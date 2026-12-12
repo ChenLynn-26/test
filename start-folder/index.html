@@ -1,12 +1,81 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>佐藤 結衣 | ポートフォリオ</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>こんばんは</h1>
-    <h2>リモートプッシュブランチ</h2>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">佐藤 結衣のポートフォリオ</h1>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">ホーム</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 自己紹介セクション -->
+    <section class="card profile-section">
+      <h2>自己紹介</h2>
+      <img src="img/profile.png" alt="佐藤 結衣のプロフィール画像" class="profile-img">
+      <p class="profile-name">佐藤 結衣（Sato Yui）</p>
+      <p class="profile-text">
+        はじめまして。佐藤 結衣と申します。<br>
+        読みやすさやレイアウトのバランスを大切にしたWeb制作・フロントエンドを学んでいます。
+      </p>
+    </section>
+
+    <!-- スキル紹介セクション -->
+    <section class="card skills-section">
+      <h2>スキル</h2>
+      <p class="section-lead">現在学習・実践している主なスキルです。</p>
+      <ul class="skill-list">
+        <li>HTML / CSS</li>
+        <li>レスポンシブ・レイアウト</li>
+        <li>フォーム実装</li>
+        <li>Git / GitHub</li>
+      </ul>
+    </section>
+
+    <!-- ポートフォリオセクション -->
+    <section class="card portfolio-section">
+      <h2>ポートフォリオ</h2>
+      <p class="section-lead">これまでに制作した作品の一部です。</p>
+      <div class="portfolio-grid">
+        <article class="work-card">
+          <img src="img/work1.png" alt="作品1：自己紹介ページのスクリーンショット">
+          <h3>自己紹介ページ</h3>
+          <p>余白や色使いを意識して作成したシンプルなプロフィールページです。</p>
+        </article>
+        <article class="work-card">
+          <img src="img/work2.png" alt="作品2：お問い合わせフォームのスクリーンショット">
+          <h3>お問い合わせフォーム</h3>
+          <p>入力項目やボタンの押しやすさに配慮したフォームデザインです。</p>
+        </article>
+        <article class="work-card">
+          <img src="img/work3.png" alt="作品3：ミニサイトのスクリーンショット">
+          <h3>ミニWebサイト</h3>
+          <p>ヘッダー・ナビゲーション・フッターを整えた複数ページ構成です。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- お問い合わせ誘導 -->
+    <section class="card contact-cta">
+      <h2>お問い合わせ</h2>
+      <p>制作のご相談やご質問は、専用フォームよりお気軽にご連絡ください。</p>
+      <a href="contact.html" class="cta-link">お問い合わせフォームへ進む</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 佐藤 結衣</p>
+  </footer>
 </body>
 </html>

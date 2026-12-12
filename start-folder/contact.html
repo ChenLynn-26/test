@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 佐藤 結衣</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">佐藤 結衣のポートフォリオ</h1>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="contact.html" class="active">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card contact-section">
+      <h2>お問い合わせフォーム</h2>
+      <p class="section-lead">以下の項目をご入力のうえ、送信ボタンを押してください。</p>
+
+      <form action="#" method="POST" class="contact-form">
+        <div class="form-group">
+          <label for="name">お名前</label>
+          <input type="text" id="name" name="name" placeholder="例：佐藤 結衣" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" placeholder="example@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="purpose">お問い合わせ種別</label>
+          <select id="purpose" name="purpose">
+            <option value="">選択してください</option>
+            <option value="job">お仕事のご相談・依頼</option>
+            <option value="recruit">採用・面談のご案内</option>
+            <option value="question">ご質問・その他</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">メッセージ</label>
+          <textarea id="message" name="message" rows="5" placeholder="お問い合わせ内容をご記入ください" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">送信する</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 佐藤 結衣</p>
+  </footer>
+</body>
+</html>
