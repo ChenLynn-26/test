@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>電卓アプリ | ポートフォリオ</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header>
+    <h1>電卓</h1>
+    <nav>
+      <ul>
+        <li><a href="../../index.html">ホーム</a></li>
+        <li><a href="../../work.html">課題一覧</a></li>
+        <li><a href="../../contact.html">お問い合わせ</a></li>
+        <li><a href="../work_1_3/1_3.html">関数課題（1_3）</a></li>
+        <li><a href="../work_1_4/1_4.html">基本構文課題（1_4）</a></li>
+        <li><a href="calculate.html">電卓</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>シンプル電卓</h2>
+      <div>
+        <label for="num1">値1：</label>
+        <input type="number" id="num1" placeholder="数値を入力">
+      </div>
+
+      <div>
+        <label for="operator">演算子：</label>
+        <select id="operator">
+          <option value="+">+</option>
+          <option value="-">-</option>
+          <option value="*">×</option>
+          <option value="/">÷</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="num2">値2：</label>
+        <input type="number" id="num2" placeholder="数値を入力">
+      </div>
+
+      <p id="result">両方の数値を入力してください</p>
+    </section>
+  </main>
+
+  <script src="calculate.js"></script>
+</body>
+</html>
